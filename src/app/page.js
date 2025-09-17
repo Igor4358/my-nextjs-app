@@ -15,7 +15,7 @@ export default function Home() {
         />
         <ol>
           <li>
-            Hello world 
+            Hello world Привет мир!
           </li>
           <li>Добро пожаловать в моё приложение</li>
         </ol>
